@@ -1,0 +1,22 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat Alternates', Courier, monospace;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-color: white;
+    color: rgb(26, 26, 26);
+    padding-bottom: 10rem;
+}
+
+.main_section {
+    width: 100%;
+    max-width: 140rem;
+    margin: auto;
+}

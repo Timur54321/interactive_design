@@ -1,0 +1,105 @@
+.form_box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 4rem;
+}
+
+.parameter_holder {
+    padding: 0 7rem 0 0;
+}
+
+.parameter_header {
+    font-size: 2rem;
+    color: #222222;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.parameter_input {
+    width: 100%;
+    padding: 1rem;
+    outline: none;
+    border: none;
+    font-size: 1.6rem;
+    padding-left: 2rem;
+    /* border-left: solid 0.1rem #4e4e4ecc;
+    border-bottom: solid 0.1rem #4e4e4e2c; */
+    border-bottom: solid 0.2rem #03624C;
+    border-left: solid 0.1rem #9b9b9b83;
+}
+
+.add_parameter, .send_btn {
+    margin-top: 5rem;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    color: #17876E;
+    font-weight: 600;
+    background-color: #ffffff;
+    cursor: pointer;
+    outline: none;
+    border: solid 2px #17876E;
+    border-radius: 3rem;
+    transition: all 0.5s;
+    margin-right: 4rem;
+}
+
+.add_parameter:hover, .send_btn:hover {
+    border-radius: 0;
+    background-color: #17876E;
+    color: #ffffff;
+}
+
+.load_image_box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 4rem;
+    column-gap: 4rem;
+    padding: 0 20rem;
+    margin-bottom: 10rem;
+}
+
+.hero_box {
+    margin-bottom: 5rem;
+}
+
+.sell_image_holder {
+    display: flex;
+    height: 30rem;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.2rem;
+    color: #2D3B43;
+    cursor: pointer;
+    border-radius: 3rem;
+    transition: all 0.5s;
+    -webkit-box-shadow: 0px 0px 20px 0px rgba(34, 60, 80, 0.12);
+    -moz-box-shadow: 0px 0px 20px 0px rgba(34, 60, 80, 0.12);
+    box-shadow: 0px 0px 20px 0px rgba(34, 60, 80, 0.12);
+    background-size: cover;
+    background-position: 20%;
+}
+
+.sell_image_holder:hover {
+    background-color: #2D3B43;
+    color: white;
+}
+
+
+.sell_title {
+    font-size: 3.6rem;
+    font-weight: 600;
+    margin-bottom: 3rem;
+}
+
+.load_image_title {
+    font-size: 2.4rem;
+    font-weight: 500;
+    color: rgb(71, 71, 71);
+    margin-bottom: 3rem;
+}
+
+.parameter_title {
+    margin-top: 8rem;
+    font-size: 3.2rem;
+    margin-bottom: 2rem;
+}

@@ -1,0 +1,53 @@
+.header_box {
+    width: 100%;
+    max-width: 140rem;
+    display: flex;
+    margin: auto;
+    gap: 2rem;
+    justify-content: right;
+    padding: 3rem 0;
+    align-items: center;
+    border-bottom: solid 0.1rem #d6d6d6;
+}
+
+.user_name, .user_image_holder {
+    cursor: pointer;
+}
+
+.user_name {
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+.user_name:hover {
+    text-decoration: underline;
+}
+
+.user_image_holder {
+    width: 4rem;
+    height: 4rem;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.nav_user_photo {
+    height: 100%;
+}
+
+.get_out {
+    cursor: pointer;
+}
+
+.get_out:hover {
+    text-decoration: underline;
+}
+
+.authorization_btn {
+    font-size: 1.4rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.authorization_btn:hover {
+    text-decoration: underline;
+}

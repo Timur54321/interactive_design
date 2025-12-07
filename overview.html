@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/overview.css">
+    <link rel="stylesheet" href="/style/header.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header_box">
+        <p class="get_out">Выйти</p>
+        <p class="user_name">Гатауллин Тимур</p>
+        <div class="user_image_holder">
+            <img class="nav_user_photo" src="./data/users/pilot.jpg" alt="">
+        </div>
+        <!-- <p class="authorization_btn">Зарегистрироваться</p>
+        <p class="authorization_btn" id="login_btn">Войти</p> -->
+    </header>
+    <main>
+        <section class="main_section">
+            
+            <div class="hero_box">
+                <div class="hero_top_box">
+                    <h1 class="hero_title">Арендовать квартиру в Казани - подбор объектов</h1>
+                    <div class="hero_flat_box">
+                        <h1 class="flats">1384</h1>
+                        <h4 class="flats_text">квартиры</h4>
+                    </div>
+                </div>
+                <div class="hero_bottom_box">
+                    
+                    <button class="hero_btn">
+                        <img src="/data/deal.png" alt="">
+                        <p>Снять</p>
+                    </button>
+                    
+                    <button class="hero_btn" id="pushthat">
+                        <img src="/data/give.png" alt="">
+                        <p>Сдать</p>
+                    </button>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 3rem; margin-top: 5rem; margin-bottom: 5rem;">
+                <input type="text" class="searchBar" placeholder="Трехкомнатная квартира...">
+                <button style="border-radius: 3rem;">Найти</button>
+            </div>
+
+            <div class="navigation_box">
+                <div class="navigation_item active_nav_item">
+                    Квартиры
+                </div>
+                <div class="navigation_item">
+                    Команты
+                </div>
+                <div class="navigation_item">
+                    Дома
+                </div>
+                <div class="navigation_item">
+                    Участки
+                </div>
+                <div class="navigation_item">
+                    Коммерческая недвижимость
+                </div>
+            </div>
+
+            <div class="filters_box">
+                <div class="filters_holder">
+                    <div class="room_count filter_active">
+                        Студия
+                    </div>
+                    <div class="room_count">
+                        1к.
+                    </div>
+                    <div class="room_count">
+                        2к.
+                    </div>
+                    <div class="room_count">
+                        3к.
+                    </div>
+                    <div class="room_count">
+                        4к.
+                    </div>
+                </div>
+                <div class="filters_holder">
+                    <div class="filter_from_to">
+                        от
+                    </div>
+                    <div class="filter_input">
+                        <input type="text" value="500 000">
+                    </div>
+                    <div class="filter_unit">
+                        Руб.
+                    </div>
+                    <div class="filter_from_to">
+                        до
+                    </div>
+                    <div class="filter_input">
+                        <input type="text" value="95 000 000">
+                    </div>
+                    <div class="filter_unit">
+                        Руб.
+                    </div>
+                </div>
+                <div class="filters_holder">
+                    <div class="filter_from_to">
+                        от
+                    </div>
+                    <div class="filter_input surface_input">
+                        <input type="text" value="10">
+                    </div>
+                    <div class="filter_unit">
+                        м²
+                    </div>
+                    <div class="filter_from_to">
+                        до
+                    </div>
+                    <div class="filter_input surface_input">
+                        <input type="text" value="156">
+                    </div>
+                    <div class="filter_unit">
+                        м²
+                    </div>
+                </div>
+                <div class="filters_holder">
+                    <div class="floor">
+                        Этаж
+                    </div>
+                    <div class="filter_floor floor_active">
+                        1-5
+                    </div>
+                    <div class="filter_floor">
+                        6-11
+                    </div>
+                    <div class="filter_floor">
+                        12+
+                    </div>
+                </div>
+            </div>
+
+            <button class="show_objects_btn">
+                Показать 1385 объектов
+            </button>
+
+            <h1 class="main_content_title">
+                Найдено 1358 объектов
+            </h1>
+
+            <div class="appartments_box">
+                            
+                <div class="appartment_item">
+                    <div class="image_presenter">
+                        <div class="images_holder" data-slide="1">
+                            <img src="/data/flat_1(1).jpg" alt="">
+                            <img src="/data/flat_1(2).jpg" alt="">
+                            <img src="/data/flat_1(3).jpg" alt="">
+                            <img src="/data/flat_1(4).jpg" alt="">
+                        </div>
+
+                        <div class="slider_btn left_one">
+                            <img src="/data/left-chevron.png" alt="">
+                        </div>
+                        <div class="slider_btn right_one">
+                            <img src="/data/chevron.png" alt="">
+                        </div>
+                    </div>
+
+                    <h3 class="appartment_price">70.000Р/мес.</h3>
+                    <div class="appartment_parameters">
+                        <p class="appartment_param">3 комн</p>
+                        <p class="appartment_param">67.2 м²</p>
+                        <p class="appartment_param">1/6 этаж</p>
+                    </div>
+
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+
+                    <button class="coolButton">Подробнее</button>
+                </div>                
+                <div class="appartment_item">
+                    <div class="image_presenter">
+                        <div class="images_holder" data-slide="1">
+                            <img src="/data/flat_1(1).jpg" alt="">
+                            <img src="/data/flat_1(2).jpg" alt="">
+                            <img src="/data/flat_1(3).jpg" alt="">
+                            <img src="/data/flat_1(4).jpg" alt="">
+                        </div>
+
+                        <div class="slider_btn left_one">
+                            <img src="/data/left-chevron.png" alt="">
+                        </div>
+                        <div class="slider_btn right_one">
+                            <img src="/data/chevron.png" alt="">
+                        </div>
+                    </div>
+
+                    <h3 class="appartment_price">70.000Р/мес.</h3>
+                    <div class="appartment_parameters">
+                        <p class="appartment_param">3 комн</p>
+                        <p class="appartment_param">67.2 м²</p>
+                        <p class="appartment_param">1/6 этаж</p>
+                    </div>
+
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+
+                    <button class="coolButton">Подробнее</button>
+                </div>                
+                <div class="appartment_item">
+                    <div class="image_presenter">
+                        <div class="images_holder" data-slide="1">
+                            <img src="/data/flat_1(1).jpg" alt="">
+                            <img src="/data/flat_1(2).jpg" alt="">
+                            <img src="/data/flat_1(3).jpg" alt="">
+                            <img src="/data/flat_1(4).jpg" alt="">
+                        </div>
+
+                        <div class="slider_btn left_one">
+                            <img src="/data/left-chevron.png" alt="">
+                        </div>
+                        <div class="slider_btn right_one">
+                            <img src="/data/chevron.png" alt="">
+                        </div>
+                    </div>
+
+                    <h3 class="appartment_price">70.000Р/мес.</h3>
+                    <div class="appartment_parameters">
+                        <p class="appartment_param">3 комн</p>
+                        <p class="appartment_param">67.2 м²</p>
+                        <p class="appartment_param">1/6 этаж</p>
+                    </div>
+
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+
+                    <button class="coolButton">Подробнее</button>
+                </div>                
+                <div class="appartment_item">
+                    <div class="image_presenter">
+                        <div class="images_holder" data-slide="1">
+                            <img src="/data/flat_1(1).jpg" alt="">
+                            <img src="/data/flat_1(2).jpg" alt="">
+                            <img src="/data/flat_1(3).jpg" alt="">
+                            <img src="/data/flat_1(4).jpg" alt="">
+                        </div>
+
+                        <div class="slider_btn left_one">
+                            <img src="/data/left-chevron.png" alt="">
+                        </div>
+                        <div class="slider_btn right_one">
+                            <img src="/data/chevron.png" alt="">
+                        </div>
+                    </div>
+
+                    <h3 class="appartment_price">70.000Р/мес.</h3>
+                    <div class="appartment_parameters">
+                        <p class="appartment_param">3 комн</p>
+                        <p class="appartment_param">67.2 м²</p>
+                        <p class="appartment_param">1/6 этаж</p>
+                    </div>
+
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+
+                    <button class="coolButton">Подробнее</button>
+                </div>                
+                <div class="appartment_item">
+                    <div class="image_presenter">
+                        <div class="images_holder" data-slide="1">
+                            <img src="/data/flat_1(1).jpg" alt="">
+                            <img src="/data/flat_1(2).jpg" alt="">
+                            <img src="/data/flat_1(3).jpg" alt="">
+                            <img src="/data/flat_1(4).jpg" alt="">
+                        </div>
+
+                        <div class="slider_btn left_one">
+                            <img src="/data/left-chevron.png" alt="">
+                        </div>
+                        <div class="slider_btn right_one">
+                            <img src="/data/chevron.png" alt="">
+                        </div>
+                    </div>
+
+                    <h3 class="appartment_price">70.000Р/мес.</h3>
+                    <div class="appartment_parameters">
+                        <p class="appartment_param">3 комн</p>
+                        <p class="appartment_param">67.2 м²</p>
+                        <p class="appartment_param">1/6 этаж</p>
+                    </div>
+
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+
+                    <button class="coolButton">Подробнее</button>
+                </div>                
+                <div class="appartment_item">
+                    <div class="image_presenter">
+                        <div class="images_holder" data-slide="1">
+                            <img src="/data/flat_1(1).jpg" alt="">
+                            <img src="/data/flat_1(2).jpg" alt="">
+                            <img src="/data/flat_1(3).jpg" alt="">
+                            <img src="/data/flat_1(4).jpg" alt="">
+                        </div>
+
+                        <div class="slider_btn left_one">
+                            <img src="/data/left-chevron.png" alt="">
+                        </div>
+                        <div class="slider_btn right_one">
+                            <img src="/data/chevron.png" alt="">
+                        </div>
+                    </div>
+
+                    <h3 class="appartment_price">70.000Р/мес.</h3>
+                    <div class="appartment_parameters">
+                        <p class="appartment_param">3 комн</p>
+                        <p class="appartment_param">67.2 м²</p>
+                        <p class="appartment_param">1/6 этаж</p>
+                    </div>
+
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+
+                    <button class="coolButton">Подробнее</button>
+                </div>                
+                <div class="appartment_item">
+                    <div class="image_presenter">
+                        <div class="images_holder" data-slide="1">
+                            <img src="/data/flat_1(1).jpg" alt="">
+                            <img src="/data/flat_1(2).jpg" alt="">
+                            <img src="/data/flat_1(3).jpg" alt="">
+                            <img src="/data/flat_1(4).jpg" alt="">
+                        </div>
+
+                        <div class="slider_btn left_one">
+                            <img src="/data/left-chevron.png" alt="">
+                        </div>
+                        <div class="slider_btn right_one">
+                            <img src="/data/chevron.png" alt="">
+                        </div>
+                    </div>
+
+                    <h3 class="appartment_price">70.000Р/мес.</h3>
+                    <div class="appartment_parameters">
+                        <p class="appartment_param">3 комн</p>
+                        <p class="appartment_param">67.2 м²</p>
+                        <p class="appartment_param">1/6 этаж</p>
+                    </div>
+
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+
+                    <button class="coolButton">Подробнее</button>
+                </div>                
+
+                
+            </div>
+        </section>
+        <div class="black_overlay display_none"></div>
+        <div class="login_box display_none">
+            <h2 class="card_item--name">Войти</h2>
+            <form class="form_box" action="">
+                <div class="input_box">
+                    <h3 class="input_title">Логин (почта)</h3>
+                    <input class="base_input" placeholder="Имя" id="email_login">
+                </div>
+                <div class="input_box">
+                    <h3 class="input_title">Пароль</h3>
+                    <input class="base_input" placeholder="Фамилия" id="password_login">
+                </div>
+            </form>
+            <button class="save_button" id="send_action">
+                Отправить
+            </button>
+            <div class="close_icon close_icon_login">
+                <img src="./data/close.png" alt="">
+            </div>
+        </div>
+
+    </main>
+
+    <script src="/js/overview.js"></script>
+</body>
+</html>

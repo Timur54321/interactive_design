@@ -1,0 +1,215 @@
+main {
+    padding-top: 20rem;
+}
+
+.current_path {
+    display: flex;
+    font-size: 1.2rem;
+    color: rgb(160, 160, 160);
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.current_path h3 {
+    font-weight: 400;
+}
+.current_page {
+    color: rgb(36, 36, 36);
+}
+
+.hero_box {
+    display: grid;
+    column-gap: 3rem;
+    grid-template-columns: 8fr 40fr 40fr;
+    margin-bottom: 8rem;
+}
+
+.secondary_images_box {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;  
+}
+
+.second_image {
+    width: 12rem;
+    height: 10rem;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+
+.image_holder {
+    height: 50rem;
+    overflow: hidden;
+    border-radius: 3rem;
+}
+
+.image_holder img {
+    margin-top: -10rem;
+    width: 100%;
+}
+
+.location_block {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 5rem;
+}
+
+.location_block img {
+    width: 2rem;
+}
+
+.object_description_box {
+    padding-top: 2rem;
+}
+
+.object_id {
+    font-size: 1.4rem;
+    color: rgb(145, 145, 145);
+    font-weight: 500;
+}
+
+.object_name {
+    font-size: 3.6rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+.characteristic_item {
+    width: 20rem;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+
+.characteristic_name {color: rgb(92, 92, 92);}
+.characteristic_name, .characteristic_descr {
+    font-size: 1.6rem;
+}
+
+.price_for_msquare {
+    margin-top: 5rem;
+    font-size: 1.6rem;
+    color: rgb(92, 92, 92);
+    font-weight: 600;
+}
+
+.price {
+    font-size: 4.8rem;
+    font-weight: 500;
+}
+
+.buy_btn {
+    margin-top: 3rem;
+    padding: 1.5rem 5rem;
+    border: solid 0.2rem #03624C;
+    color: #03624C;
+    font-size: 1.6rem;
+    font-weight: 500;
+    background: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.buy_btn:hover {
+    background-color: #03624C;
+    color: white;
+}
+
+.extra_info_box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.description_box, .information_box {
+    padding: 5rem;
+    border: solid 0.1rem rgb(209, 209, 209);
+    border-radius: 3rem;
+}
+
+.description_box {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.information_box {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.description_title {
+    font-size: 2.4rem;
+}
+
+.description_info {
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: rgb(65, 65, 65);
+}
+
+.description_param_box {
+    width: 20rem;
+    display: flex;
+    justify-content: space-between  ;
+}
+
+.description_param_name {
+    font-size: 1.4rem;
+    color: rgb(92, 92, 92);
+    font-weight: 500;
+}
+
+.description_param_value {
+    font-size: 1.4rem;
+    color: rgb(36, 36, 36);
+    font-weight: 500;
+}
+
+.operation_type, .operation_status {
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin-bottom: 4rem;
+}
+
+.purchaser, .owner, .rieltor {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 2rem;
+    border: solid 0.1rem rgb(204, 204, 204);
+    padding: 1rem 5rem;
+    border-radius: 3rem;
+}
+
+.role_photo {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    justify-self: right;
+}
+
+.user_role, .user_fio {
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+.user_role {
+    color: rgb(100, 100, 100);
+}
+
+.user_fio {
+    font-size: 1.6rem;
+}
+
+
+

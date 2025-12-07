@@ -1,0 +1,121 @@
+.hero_section {
+    width: 100%;
+    max-width: 140rem;
+    margin: auto;
+    margin-top: 20rem;
+}
+
+.hero_header, .parameter_title {
+    font-size: 3.6rem;
+    margin-bottom: 4rem;
+}
+
+.parameter_title {
+    margin-top: 8rem;
+}
+
+.load_box {
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    column-gap: 5rem;
+}
+
+.load_button--box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.load_image--btn {
+    width: 80%;
+    height: 25rem;
+    padding: 8rem 0;
+    outline: none;
+    border: 0.1rem solid rgba(34, 34, 34, 0.185);
+    border-radius: 2rem;
+    cursor: pointer;
+    font-size: 2rem;
+    color: #4e4e4e;
+    font-weight: 600;
+    background-color: #ffffff;
+    -webkit-box-shadow: 0px 0px 22px 1px rgba(121, 121, 121, 0.27);
+    -moz-box-shadow: 0px 0px 22px 1px rgba(121, 121, 121, 0.27);
+    box-shadow: 0px 0px 22px 1px rgba(121, 121, 121, 0.27);
+    /* background-image: url("../data/users/pilot.jpg"); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.5s;
+}
+
+.load_image--btn:hover {
+    border-radius: 0;
+    transform: scale(1.05);
+    background-color: #17876E;
+    color: white;
+}
+
+.form_box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 4rem;
+}
+
+.parameter_holder {
+    padding: 0 7rem 0 0;
+}
+
+.parameter_header {
+    font-size: 2rem;
+    color: #222222;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.parameter_input {
+    width: 100%;
+    padding: 1rem;
+    outline: none;
+    border: none;
+    font-size: 1.6rem;
+    padding-left: 2rem;
+    border-bottom: solid 0.2rem #03624C;
+    border-left: solid 0.1rem #9b9b9b83;
+}
+
+.add_parameter, .send_btn {
+    margin-top: 5rem;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    color: #222222;
+    font-weight: 600;
+    background-color: #ffffff;
+    cursor: pointer;
+    outline: none;
+    border: solid 2px #222222;
+    border-radius: 3rem;
+    transition: all 0.5s;
+    margin-right: 4rem;
+}
+
+.add_parameter:hover, .send_btn:hover {
+    border-radius: 0;
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.send_info {
+    width: 30rem;
+    height: 6rem;
+    background-color: white;
+    color: #03624C;
+    font-size: 1.8rem;
+    border: 0.2rem solid #03624C;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.send_info:hover {
+    background-color: #03624C;
+    color: white;
+}

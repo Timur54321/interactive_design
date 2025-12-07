@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/overview.css">
+    <link rel="stylesheet" href="/style/sell.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <section class="main_section">
+            
+
+            <div class="hero_box">
+                <div class="hero_top_box">
+                    <h1 class="hero_title">Арендовать квартиру в Казани - подбор объектов</h1>
+                    <div class="hero_flat_box">
+                        <h1 class="flats">1384</h1>
+                        <h4 class="flats_text">квартиры</h4>
+                    </div>
+                </div>
+                <div class="hero_bottom_box"> 
+                    
+                    <button class="hero_btn">
+                        <img src="/data/deal.png" alt="">
+                        <p>Снять</p>
+                    </button>
+                    
+                    <button class="hero_btn">
+                        <img src="/data/give.png" alt="">
+                        <p>Сдать</p>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sell_box">
+                <h1 class="sell_title">Добавить недвижимость</h1>
+                <h2 class="load_image_title">Загрузите фотографии</h2>
+                <div class="load_image_box">
+                    <div class="sell_image_holder" onclick="document.getElementById('first').click()">Загрузить фото <input id="first" data-photo="1" class="photo_input" type="file" style="display: none;"></div>
+                    <div class="sell_image_holder" onclick="document.getElementById('second').click()">Загрузить фото <input id="second" data-photo="2" class="photo_input" type="file" style="display: none;"></div>
+                    <div class="sell_image_holder" onclick="document.getElementById('third').click()">Загрузить фото <input id="third" data-photo="3" class="photo_input" type="file" style="display: none;"></div>
+                    <div class="sell_image_holder" onclick="document.getElementById('fourth').click()">Загрузить фото <input id="fourth" data-photo="4" class="photo_input" type="file" style="display: none;"></div>
+                </div>
+                <input type="checkbox" style="width: 3rem; height: 3rem; margin-right: 1rem;">
+                <label for="supercheck" style="font-size: 2rem;">Я ознакомился с <a href="#">правилами пользования платформы</a> и <a href="№">политикой конфиденциальности</a> </label>
+                <div class="parameters_box">
+                    <h1 class="parameter_title">Основные характеристики</h1>
+                    <form class="form_box">
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Название</h3>
+                            <input class="parameter_input" type="text" placeholder="Объект">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Описание</h3>
+                            <input class="parameter_input" type="text" placeholder="Квартира">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Название</h3>
+                            <input class="parameter_input" type="text" placeholder='Тип сделки'>
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Описание</h3>
+                            <input class="parameter_input" type="text" placeholder="Аренда">
+                        </div>
+                    </form>
+                    <h1 class="parameter_title">Параметры</h1>
+                    <form class="form_box" id="parameters_form">
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Название параметра</h3>
+                            <input class="parameter_input" type="text" placeholder="Количество комнат">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Описание</h3>
+                            <input class="parameter_input" type="text" placeholder="4">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Название параметра</h3>
+                            <input class="parameter_input" type="text" placeholder="Этаж">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Описание</h3>
+                            <input class="parameter_input" type="text" placeholder="7">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Название параметра</h3>
+                            <input class="parameter_input" type="text" placeholder="Площадь">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Описание</h3>
+                            <input class="parameter_input" type="text" placeholder="78 м²">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Название параметра</h3>
+                            <input class="parameter_input" type="text" placeholder="Местоположение">
+                        </div>
+                        <div class="parameter_holder">
+                            <h3 class="parameter_header">Описание</h3>
+                            <input class="parameter_input" type="text" placeholder="Ул. Шевченко 12А">
+                        </div>
+                    </form>
+                    <div>
+                        <button class="add_parameter">
+                            +
+                        </button>
+                        <button class="send_btn">
+                            Отправить
+                        </button>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <script src="/js/sell.js"></script>
+    </main>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/object.css">
+    <link rel="stylesheet" href="/style/sell.css">
+    <!-- <link rel="stylesheet" href="/style/profile.css"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <section class="main_section">
+            <div class="current_path">
+                <h3>Главная</h3>
+                <h3>></h3>
+                <h3>Арендовать</h3>
+                <h3>></h3>
+                <h3>Квартиры</h3>
+                <h3>></h3>
+                <h3 class="current_page">Продажа 4-комн. квартира, 105 м², 2/5 этаж</h3>
+            </div>
+
+            <div class="hero_box">
+                <div class="secondary_images_box">
+                    <img class="second_image" src="/data/flat_1(1).jpg" alt="">
+                    <img class="second_image" src="/data/flat_1(2).jpg" alt="">
+                    <img class="second_image" src="/data/flat_1(3).jpg" alt="">
+                    <img class="second_image" src="/data/flat_1(4).jpg" alt="">
+                </div>
+                <div class="image_holder">
+                    <img src="/data/flat_1(1).jpg" alt="">
+                </div>
+                <div class="object_description_box">
+                    <h3 class="object_id">id193jfa2jpf3FJf32</h3>
+                    <h1 class="object_name">Аренда 4-комн. квартира, 105 м², 2/5 этаж</h1>
+                    <div class="location_block">
+                        <img src="/data/location.png" alt="">
+                        <p class="location">ул. Гагарина, д. 67, Казань, Ново-Савиновский</p>
+                    </div>
+                    <div class="characteristic_item">
+                        <p class="characteristic_name">Комнат</p>
+                        <p class="characteristic_descr">4</p>
+                    </div>
+                    <div class="characteristic_item">
+                        <p class="characteristic_name">Площадь</p>
+                        <p class="characteristic_descr">104.12 м²</p>
+                    </div>
+                    <p class="price_for_msquare">563 515 Р/м²</p>
+                    <p class="price">70.000&#x20bd/мес. </p>
+
+                    <button class="buy_btn" id="purchase">
+                        Оформить заявку
+                    </button>
+
+                    <button class="buy_btn">
+                        В Избранное
+                    </button>
+                </div>
+            </div>
+
+            <div class="extra_info_box">
+                <div class="description_box">
+                    <h2 class="description_title">Описание Квартиры</h2>
+                    <p class="description_info">Роскошь, комфорт и безопасность в самом сердце Казани!</p>
+                    <p class="description_info">По запросу можем выслать видео-обзор квартиры!</p>
+                    <p class="description_info">Мечтаете о жизни в центре города, но цените уют, пространство и безопасность? 
+                        Представляем вам шикарную евро-четырехкомнатную квартиру (104 м²) в элитном ЖК бизнес-класса в самом центре Казани! 
+                        Это уникальное предложение в самом центре Казани! 
+                        Единственное предложение с шикарным ремонтом и с большим квадратным метром на одной из самых престижных и самых современных улиц Казани ! 
+                        В этом ЖК и на этой улице вы ощутите престиж, безопасность, комфорт , уют и европейскую атмосферу (ритм)  жизни! 
+                        Вся улица в ЖК Элит Класса! 
+                        Вся инфраструктура в шаговой  доступности !</p>
+                    <p class="description_info">Ваша эксклюзивная квартира ждет вас! </p>
+                </div>
+                <div class="information_box">
+                    <div class="object_params">
+                        <p class="operation_type">Лица причастные к объекту</p>
+                        <div class="purchaser">
+                            <p class="user_role">Покупатель</p>
+                            <img class="role_photo" src="/data/users/andrew.jpg" alt="">
+                            <p class="user_fio">Тихонов Андрей</p>
+                        </div>
+                        <div class="owner">
+                            <p class="user_role">Владелец</p>
+                            <img class="role_photo" src="/data/users/pilot.jpg" alt="">
+                            <p class="user_fio">Гатауллин Тимур</p>
+                        </div>
+                        <div class="rieltor">
+                            <p class="user_role">Рилетор</p>
+                            <img class="role_photo" src="/data/users/krutoi.jpg" alt="">
+                            <p class="user_fio">Валиев Нияз</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="cool_block" style="width: 100%; height: 100vh; position: fixed; top: 0; left: 0; background-color: rgba(0, 0, 0, 0.637); display: none; align-items: center; justify-content: center;">
+            <div style="background-color: white; padding: 3rem 7rem; border-radius: 2rem; display: grid; grid-template-columns: repeat(2, 1fr); row-gap: 3rem; column-gap: 5rem;">
+                <div class="parameter_holder">
+                    <h3 class="parameter_header">Имя</h3>
+                    <input class="parameter_input" type="text" placeholder="Введите имя">
+                </div>
+                <div class="parameter_holder">
+                    <h3 class="parameter_header">Фамилия</h3>
+                    <input class="parameter_input" type="text" placeholder="Введите фамилию">
+                </div>
+                <div class="parameter_holder">
+                    <h3 class="parameter_header">Телефон</h3>
+                    <input class="parameter_input" type="text" placeholder="89999999">
+                </div>
+                <div class="parameter_holder">
+                    <h3 class="parameter_header">Почта</h3>
+                    <input class="parameter_input" type="text" placeholder="example@example.com">
+                </div>
+                <button class="buy_btn" id="close">Закрыть</button>
+                <button class="buy_btn" id="send">Отправить</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/object.js"></script>
+</body>
+</html>
